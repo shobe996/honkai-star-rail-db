@@ -3508,7 +3508,7 @@ export const lightCones = {
       'https://static.wikia.nocookie.net/houkai-star-rail/images/c/ce/Light_Cone_Colors_for_Tomorrow_Artwork.png/revision/latest',
   },
   See_You_at_the_Worlds_End: {
-    id: 0,
+    id: 10633,
     name: "See You at the World's End!",
     icon_url:
       "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3c/Light_Cone_See_You_at_the_World's_End!_Icon.png/revision/latest",
