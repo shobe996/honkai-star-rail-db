@@ -2287,6 +2287,9 @@ export const characters = {
     release_date: new Date('2026-02-13'),
     splash_art_url:
       'https://static.wikia.nocookie.net/houkai-star-rail/images/e/e1/Character_Yao_Guang_Splash_Art.png/revision/latest',
+    outfits: [
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/d/d7/Character_Yao_Guang_Fleeting_Glow_Splash_Art.png/revision/latest',
+    ],
   },
   Sparxie: {
     id: 4737,
@@ -2633,8 +2636,9 @@ export const characters = {
   Aeon_Aha: {
     id: 10393,
     name: 'Aeon ★ Aha',
-    icon_url: 'https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png?x-oss-process=image/format,webp/quality,Q_90',
-    desc: '<p>Cries and comedy intertwine, and the deathly still cosmos awakens to daybreak in a farce.</p><p>Stepping back onto the stage of the Path, I tear off the god\'s mask. Who is Aha? I am Aha!</p><p>To play, to trick, to hunt... Please bear witness to an improv tour where humans and gods dance as one!</p>',
+    icon_url:
+      'https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png?x-oss-process=image/format,webp/quality,Q_90',
+    desc: "<p>Cries and comedy intertwine, and the deathly still cosmos awakens to daybreak in a farce.</p><p>Stepping back onto the stage of the Path, I tear off the god's mask. Who is Aha? I am Aha!</p><p>To play, to trick, to hunt... Please bear witness to an improv tour where humans and gods dance as one!</p>",
     path: paths.Elation,
     faction: factions.Cosmos,
     rarity: characterRarities.Five_Star,
@@ -2654,7 +2658,66 @@ export const characters = {
       },
     },
     release_date: new Date('2026-11-11'),
-    splash_art_url: 'https://static.wikia.nocookie.net/houkai-star-rail/images/5/54/Character_Aeon_%E2%98%85_Aha_Splash_Art.png/revision/latest',
-    outfits: ['https://static.wikia.nocookie.net/houkai-star-rail/images/4/4c/Character_Aeon_%E2%98%85_Aha_Star_Lotto_Splash_Art.png/revision/latest']
+    splash_art_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/5/54/Character_Aeon_%E2%98%85_Aha_Splash_Art.png/revision/latest',
+    outfits: [
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/4/4c/Character_Aeon_%E2%98%85_Aha_Star_Lotto_Splash_Art.png/revision/latest',
+    ],
+  },
+  Ellen: {
+    id: 10630,
+    name: 'Ellen',
+    icon_url:
+      'https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e57eb21743fda51a86a4c91b3a6866d1.png?x-oss-process=image/format,webp/quality,Q_90',
+    desc: "<p>Diligently slacking off, punctually late... Today is just another day of this working gal getting defeated by her alarm clock!</p><p>Even in another world, she still has to do her holiday homework. And despite being the tour group's bodyguard, she somehow keeps nodding off on her feet...</p><p>But please, whatever you do, don't mess with her. Aside from that languid tail, she's also got razor-sharp shark teeth.</p>",
+    path: paths.Destruction,
+    faction: factions.Another_World,
+    rarity: characterRarities.Five_Star,
+    type: types.Ice,
+    stats: {
+      level1: {
+        base_speed: 96,
+        base_hp: 163,
+        base_atk: 102,
+        base_def: 72,
+      },
+      level80: {
+        base_speed: 96,
+        base_hp: 1203,
+        base_atk: 756,
+        base_def: 533,
+      },
+    },
+    release_date: new Date('2026-12-23'),
+    splash_art_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/8/8a/Character_Ellen_Splash_Art.png/revision/latest',
+  },
+  Astra_Yao: {
+    id: 10631,
+    name: 'Astra Yao',
+    icon_url:
+      'https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/cbf0f6b27c4fd919f00244512c1c74f4.png?x-oss-process=image/format,webp/quality,Q_90',
+    desc: "<p>The stars take their seats for her, the lights dim for her, and New Eridu's most dazzling voice pierces the sky.</p><p>Offstage, she spends her vacation drifting like a cloud beneath the arcadia's clear sky.</p><p>\"Whoever you are, wherever you're from... this song is dedicated to the one and only you!\"</p>",
+    path: paths.Harmony,
+    faction: factions.Another_World,
+    rarity: characterRarities.Five_Star,
+    type: types.Quantum,
+    stats: {
+      level1: {
+        base_hp: 168,
+        base_speed: 99,
+        base_atk: 89,
+        base_def: 62,
+      },
+      level80: {
+        base_hp: 1241,
+        base_speed: 99,
+        base_atk: 659,
+        base_def: 460,
+      },
+    },
+    release_date: new Date('2026-12-23'),
+    splash_art_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/2/26/Character_Astra_Yao_Splash_Art.png/revision/latest',
   },
 } as const satisfies Record<string, Character>;

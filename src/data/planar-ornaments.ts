@@ -422,7 +422,7 @@ export const planarOrnaments = {
     },
   },
   Gods_Moment_of_Joy: {
-    id: 0,
+    id: 10637,
     name: "God's Moment of Joy",
     set: '2-Piece-Set',
     two_set_effect:
@@ -437,7 +437,7 @@ export const planarOrnaments = {
     },
   },
   Subspace_ASC_Center: {
-    id: 1,
+    id: 10638,
     name: 'Subspace ASC Center',
     set: '2-Piece-Set',
     two_set_effect:

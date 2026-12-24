@@ -3507,8 +3507,24 @@ export const lightCones = {
     full_artwork_url:
       'https://static.wikia.nocookie.net/houkai-star-rail/images/c/ce/Light_Cone_Colors_for_Tomorrow_Artwork.png/revision/latest',
   },
+  Upon_the_First_Echo_of_Aha: {
+    id: 10632,
+    name: 'Upon the First Echo of "Aha"',
+    icon_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/7/7e/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Icon.png/revision/latest',
+    effect:
+      'Improv Tour<p>Increases the wearer\'s base SPD by <span style="color: rgba(255,199,112,1)">12</span>/<span style="color: rgba(255,199,112,1)">14</span>/<span style="color: rgba(255,199,112,1)">16</span>/<span style="color: rgba(255,199,112,1)">18</span>/<span style="color: rgba(255,199,112,1)">20</span>. When using Skill on one other ally, gains <span style="color: rgba(255,199,112,1)">10</span>/<span style="color: rgba(255,199,112,1)">12</span>/<span style="color: rgba(255,199,112,1)">14</span>/<span style="color: rgba(255,199,112,1)">16</span>/<span style="color: rgba(255,199,112,1)">18 </span>Punchline. This effect can trigger at most once after a gap of every 1 turn(s). Then, enables all allies to ignore <span style="color: rgba(255,199,112,1)">16%</span>/<span style="color: rgba(255,199,112,1)">18%</span>/<span style="color: rgba(255,199,112,1)">20%</span>/<span style="color: rgba(255,199,112,1)">22%</span>/<span style="color: rgba(255,199,112,1)">24%</span> of the enemy target\'s DEF when they deal DMG during this battle. This effect cannot be stacked.</p>',
+    path: paths.Elation,
+    rarity: lightConeRarities.Five_Star,
+    stats: {
+      level1: { base_hp: 43, base_atk: 26, base_def: 24 },
+      level80: { base_hp: 952, base_atk: 582, base_def: 529 },
+    },
+    full_artwork_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest',
+  },
   See_You_at_the_Worlds_End: {
-    id: 0,
+    id: 10633,
     name: "See You at the World's End!",
     icon_url:
       "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3c/Light_Cone_See_You_at_the_World's_End!_Icon.png/revision/latest",
@@ -3531,20 +3547,35 @@ export const lightCones = {
     full_artwork_url:
       "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8d/Light_Cone_See_You_at_the_World's_End!_Artwork.png/revision/latest",
   },
-  Upon_the_First_Echo_of_Aha: {
-    id: 10632,
-    name: 'Upon the First Echo of "Aha"',
+  No_Shifts_on_Rainy_Days: {
+    id: 11117,
+    name: 'No Shifts on Rainy Days',
     icon_url:
-      'https://static.wikia.nocookie.net/houkai-star-rail/images/7/7e/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Icon.png/revision/latest',
-    effect:
-      'Improv Tour<p>Increases the wearer\'s base SPD by <span style="color: rgba(255,199,112,1)">12</span>/<span style="color: rgba(255,199,112,1)">14</span>/<span style="color: rgba(255,199,112,1)">16</span>/<span style="color: rgba(255,199,112,1)">18</span>/<span style="color: rgba(255,199,112,1)">20</span>. When using Skill on one other ally, gains <span style="color: rgba(255,199,112,1)">10</span>/<span style="color: rgba(255,199,112,1)">12</span>/<span style="color: rgba(255,199,112,1)">14</span>/<span style="color: rgba(255,199,112,1)">16</span>/<span style="color: rgba(255,199,112,1)">18 </span>Punchline. This effect can trigger at most once after a gap of every 1 turn(s). Then, enables all allies to ignore <span style="color: rgba(255,199,112,1)">16%</span>/<span style="color: rgba(255,199,112,1)">18%</span>/<span style="color: rgba(255,199,112,1)">20%</span>/<span style="color: rgba(255,199,112,1)">22%</span>/<span style="color: rgba(255,199,112,1)">24%</span> of the enemy target\'s DEF when they deal DMG during this battle. This effect cannot be stacked.</p>',
-    path: paths.Elation,
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/2/2b/Light_Cone_No_Shifts_on_Rainy_Days_Icon.png/revision/latest',
+    effect: 'Slack Off<p>Increases the wearer\'s CRIT DMG by <span style="color: rgba(255,199,112,1)">24%</span>/<span style="color: rgba(255,199,112,1)">28%</span>/<span style="color: rgba(255,199,112,1)">32%</span>/<span style="color: rgba(255,199,112,1)">36%</span>/<span style="color: rgba(255,199,112,1)">40%</span> and Energy Regeneration Rate by <span style="color: rgba(255,199,112,1)">12%</span>/<span style="color: rgba(255,199,112,1)">14%</span>/<span style="color: rgba(255,199,112,1)">16%</span>/<span style="color: rgba(255,199,112,1)">18%</span>/<span style="color: rgba(255,199,112,1)">20%</span>. When the wearer uses a Basic ATK, they gain "Snack," lasting for 2 turns. While "Snack" is active, the wearer\'s ATK increases by <span style="color: rgba(255,199,112,1)">20%</span>/<span style="color: rgba(255,199,112,1)">23%</span>/<span style="color: rgba(255,199,112,1)">26%</span>/<span style="color: rgba(255,199,112,1)">29%</span>/<span style="color: rgba(255,199,112,1)">32%</span>. At the start of battle or when the wearer uses their Ultimate, they gain "Iced Drink," lasting for 3 turns. While "Iced Drink" is active, Basic ATK and Ultimate DMG dealt by the wearer ignores <span style="color: rgba(255,199,112,1)">12%</span>/<span style="color: rgba(255,199,112,1)">14%</span>/<span style="color: rgba(255,199,112,1)">16%</span>/<span style="color: rgba(255,199,112,1)">18%</span>/<span style="color: rgba(255,199,112,1)">20%</span> of the target\'s DEF. When the wearer has both "Snack" and "Iced Drink" simultaneously, they additionally gain "Good Mood," and Basic ATK and Ultimate DMG dealt additionally ignores <span style="color: rgba(255,199,112,1)">12%</span>/<span style="color: rgba(255,199,112,1)">14%</span>/<span style="color: rgba(255,199,112,1)">16%</span>/<span style="color: rgba(255,199,112,1)">18%</span>/<span style="color: rgba(255,199,112,1)">20%</span> of the target\'s DEF.</p>',
+    path: paths.Destruction,
     rarity: lightConeRarities.Five_Star,
     stats: {
       level1: { base_hp: 43, base_atk: 26, base_def: 24 },
       level80: { base_hp: 952, base_atk: 582, base_def: 529 },
     },
     full_artwork_url:
-      'https://static.wikia.nocookie.net/houkai-star-rail/images/d/d6/Light_Cone_Upon_the_First_Echo_of_%22Aha%22_Artwork.png/revision/latest',
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/d/d1/Light_Cone_No_Shifts_on_Rainy_Days_Artwork.png/revision/latest',
+  },
+  Shine_Bright_Like_Her: {
+    id: 11118,
+    name: 'Shine Bright Like Her',
+    icon_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/8/8a/Light_Cone_Shine_Bright_Like_Her_Icon.png/revision/latest',
+    effect:
+      'Chant<p>Increases the wearer\'s ATK by <span style="color: rgba(255,199,112,1)">36%</span>/<span style="color: rgba(255,199,112,1)">45%</span>/<span style="color: rgba(255,199,112,1)">54%</span>/<span style="color: rgba(255,199,112,1)">63%</span>/<span style="color: rgba(255,199,112,1)">72%</span>. After the wearer uses their Ultimate, advances all allies\' actions by 24%, and the wearer gains "Our Melody," which increases all allies\' CRIT DMG by <span style="color: rgba(255,199,112,1)">40%</span>/<span style="color: rgba(255,199,112,1)">50%</span>/<span style="color: rgba(255,199,112,1)">60%</span>/<span style="color: rgba(255,199,112,1)">70%</span>/<span style="color: rgba(255,199,112,1)">80%</span>, lasting for 4 turn(s).</p>',
+    path: paths.Harmony,
+    rarity: lightConeRarities.Five_Star,
+    stats: {
+      level1: { base_hp: 43, base_atk: 26, base_def: 24 },
+      level80: { base_hp: 952, base_atk: 582, base_def: 529 },
+    },
+    full_artwork_url:
+      'https://static.wikia.nocookie.net/houkai-star-rail/images/c/c3/Light_Cone_Shine_Bright_Like_Her_Artwork.png/revision/latest',
   },
 } as const satisfies Record<string, LightCone>;
