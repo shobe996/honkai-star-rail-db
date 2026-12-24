@@ -1,3 +1,20 @@
+# [1.18.0](https://github.com/shobe996/honkai-star-rail-db/compare/v1.17.2...v1.18.0) (2026-12-24)
+
+
+### Bug Fixes
+
+* change order of light cones ([0d10189](https://github.com/shobe996/honkai-star-rail-db/commit/0d10189b11dbc417370949f3f08710941c6ef841))
+* fix id ([4d3f607](https://github.com/shobe996/honkai-star-rail-db/commit/4d3f607f27ca591e7096e055f54d849dcb9ad0a7))
+* fix ids ([7f24106](https://github.com/shobe996/honkai-star-rail-db/commit/7f241069280dba12d85de0fb6db7e1b586cca729))
+
+
+### Features
+
+* **character:** add Ellen and Astra Yao into character dataset ([cae5ba9](https://github.com/shobe996/honkai-star-rail-db/commit/cae5ba9b24e6c80211e15ffe4f765683f1f35c4a))
+* **light cone:** add No Shifts on Rainy Days and Shine Bright Like Her into light cone dataset ([58ff493](https://github.com/shobe996/honkai-star-rail-db/commit/58ff493febcad3d554729df2bbaee0c021c92de7))
+
+
+
 ## [1.17.2](https://github.com/shobe996/honkai-star-rail-db/compare/v1.17.1...v1.17.2) (2026-11-18)
 
 
@@ -34,16 +51,6 @@
 ### Bug Fixes
 
 * add missing base extension ([67a84cb](https://github.com/shobe996/honkai-star-rail-db/commit/67a84cb9f3844ee452c8f65a37012074d3142832))
-
-
-
-## [1.16.1](https://github.com/shobe996/honkai-star-rail-db/compare/v1.16.0...v1.16.1) (2026-11-09)
-
-
-### Bug Fixes
-
-* expose base model ([9dbcf0b](https://github.com/shobe996/honkai-star-rail-db/commit/9dbcf0b05b1504d127c8af53a038ef24dd9b31b9))
-* fix linting errors ([49c1c17](https://github.com/shobe996/honkai-star-rail-db/commit/49c1c17fedd39105bc32f2eb0ff628203e114839))
 
 
 
